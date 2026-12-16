@@ -1,6 +1,7 @@
 # This code is from flask app
 # Flask new commit
 from flask import Flask, render_template
+
 app = Flask(__name__)
 
 
